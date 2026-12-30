@@ -2,5 +2,5 @@
 	path = docs
 	url = git@github.com:cadugr/ems-algashop-docs.git
 [submodule "microservices/algashop-ordering"]
-	path = microservices/algashop-ordering
+	path = microservices/ordering
 	url = git@github.com:cadugr/ems-algashop-ordering.git
